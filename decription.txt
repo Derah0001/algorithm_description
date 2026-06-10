@@ -1,0 +1,16 @@
+Description of Question 2's Code
+
+Stage 1 - Get input: 
+The program asks us to type in two numbers, A and B.int() is used so it works with whole numbers only.
+
+Stage 2 - Compare A and B:
+An if/elif/else block checks the relationship between A and B.
+
+Stage 3 - A is greater:
+If A is greater than B the program substracts B from A and prints the result in the format A-B=A-B= result. for example if A is 3 and B is 1, it prints A-B=3-1=2.
+
+Stage 4 - B is greater: 
+If B is greater than A the program subtracts A from B and prints the reult in the format B-A=B-A=result. For example if B is 70 and A is 21, it prints B-A=70-21=49.
+
+Stage 5 - They are equal:
+if neither condition is true, the programm prints "A and B are the same".
